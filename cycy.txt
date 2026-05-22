@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: Cymie
+Handle: yca_space
+Start Time: 2026-05-21 23:53:27.335360
+End Time: 2026-05-21 23:55:04.266686
+Duration (minutes): 1.62
+Score: 1/10
+Rating: BEGINNER
+---- Threat Logs ----
+Threat: MySQL Data Theft
+ALERT: Possible brute force attempt detected
+ALERT: Failed login attempt detected from 192.168.1.211 on port
+-------------------
+Threat: FTP Credential Sniffing
+WARNING: Multiple authentication failures for service
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: Telnet Credential Theft
+ALERT: Possible brute force attempt detected
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: DNS Amplification DDoS
+NOTICE: Suspicious traffic pattern detected targeting port 
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: SMTP Phishing Campaign
+NOTICE: Suspicious traffic pattern detected targeting port 
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: RDP Brute Force Attack
+ALERT: Failed login attempt detected from 192.168.1.185 on port
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.40 on port
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: SSH Brute Force Attack
+ALERT: Possible brute force attempt detected
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: SMB Ransomware Attack
+ALERT: Possible brute force attempt detected
+ALERT: Failed login attempt detected from 192.168.1.249 on port
+-------------------
+Threat: Proxy Web Exploit
+ALERT: Possible brute force attempt detected
+ALERT: Possible brute force attempt detected
+-------------------
+===================================
